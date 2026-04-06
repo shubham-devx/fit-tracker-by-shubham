@@ -5,7 +5,7 @@ import { dietPlan } from "../data/dietData";
 import {
   getData,
   calculatePercent,
-} from "../utils/localStorage";
+} from  "../components/localStorage";
 
 export default function History() {
 

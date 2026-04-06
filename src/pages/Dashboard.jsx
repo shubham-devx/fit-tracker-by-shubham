@@ -10,7 +10,7 @@ import {
   getData,
   getTodayKey,
   calculatePercent,
-} from "../utils/localStorage";
+} from "../components/localStorage";
 
 export default function Dashboard() {
   const todayKey = getTodayKey();

@@ -1,4 +1,4 @@
-// 🔑 Save data
+// ✅ Save data
 export const saveData = (key, value) => {
   try {
     localStorage.setItem(key, JSON.stringify(value));
@@ -7,7 +7,7 @@ export const saveData = (key, value) => {
   }
 };
 
-// 📥 Get data
+// ✅ Get data
 export const getData = (key) => {
   try {
     const data = localStorage.getItem(key);
@@ -18,7 +18,7 @@ export const getData = (key) => {
   }
 };
 
-// ❌ Remove data
+// ✅ Remove data
 export const removeData = (key) => {
   try {
     localStorage.removeItem(key);
@@ -27,14 +27,14 @@ export const removeData = (key) => {
   }
 };
 
-// 🔥 Get today's key (important for your app)
+// ✅ Today's key (important for daily tracking)
 export const getTodayKey = () => {
   return new Date().toDateString();
 };
 
-// 📊 Calculate percentage
+// ✅ Calculate percentage
 export const calculatePercent = (data, total) => {
-  if (!data) return 0;
+  if (!data || total === 0) return 0;
 
   const completed = Object.values(data).filter(Boolean).length;
   return Math.round((completed / total) * 100);
