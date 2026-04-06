@@ -1,6 +1,12 @@
 import Navbar from "../components/Navbar";
 import BottomNav from "../components/BottomNav";
 import { dietPlan } from "../data/dietData";
+import {
+  saveData,
+  getData,
+  getTodayKey,
+  calculatePercent
+} from "../utils/localStorage";
 
 import {
   getData,

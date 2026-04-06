@@ -4,6 +4,12 @@ import DietCard from "../components/DietCard";
 import ProgressBar from "../components/ProgressBar";
 import Navbar from "../components/Navbar";
 import BottomNav from "../components/BottomNav";
+import {
+  saveData,
+  getData,
+  getTodayKey,
+  calculatePercent
+} from "../utils/localStorage";
 
 import {
   saveData,
